@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function BookingCTA() { return <section className="booking-cta"><div><span className="eyebrow eyebrow-light">YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to make space for a different kind of life?</h2><p>Take the first step toward clarity, connection, and meaningful change.</p></div><Link className="button button-cream" href="/schedule">Schedule a consultation <span>↗</span></Link></section>; }

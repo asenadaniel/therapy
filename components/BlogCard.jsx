@@ -1,0 +1,3 @@
+import Link from "next/link";
+import Placeholder from "@/components/Placeholder";
+export default function BlogCard({ post }) { return <article className="blog-card"><Link href={`/blog/${post.slug}`}>{post.image ? /* eslint-disable-next-line @next/next/no-img-element */ <img className="blog-card-img" src={`${post.image}?w=800&h=420&fit=crop&auto=format`} alt={post.imageAlt || ""} loading="lazy"/> : <Placeholder label="Blog featured image placeholder" />}</Link><div className="blog-meta"><span>{post.category}</span><span>{post.date}</span></div><h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3><p>{post.excerpt}</p><Link className="text-link" href={`/blog/${post.slug}`}>Read article <span>↗</span></Link></article>; }
