@@ -1755,3 +1755,49 @@ textarea {
     height: 150px;
   }
 }
+
+/* Home service sections: low waves along the bottom */
+.svc-waves,
+.svc-waves-strong {
+  height: 100px;
+  opacity: 1;
+}
+.svc-trainings,
+.svc-products,
+.svc-interested {
+  padding-bottom: 140px;
+}
+@media (max-width: 760px) {
+  .svc-waves,
+  .svc-waves-strong {
+    height: 70px;
+  }
+  .svc-trainings,
+  .svc-products,
+  .svc-interested {
+    padding-bottom: 100px;
+  }
+}
+/* ===== Home: Services & Trainings, Products, Interested ===== */
+.page-waves{position:absolute;left:0;right:0;bottom:0;height:100px;z-index:0;pointer-events:none}
+.page-waves svg{width:100%;height:100%;display:block}
+.svc-trainings,.svc-products,.svc-interested{position:relative;overflow:hidden;background:#fff;padding:60px 5% 140px}
+.svc-products,.svc-interested{padding-top:80px}
+.svc-trainings>*:not(.page-waves),.svc-products>*:not(.page-waves),.svc-interested>*:not(.page-waves){position:relative;z-index:1}
+.svc-main-title{text-align:center;font-size:30px;font-weight:600;color:#0b0b0b;margin:0 0 40px}
+.svc-row{display:grid;grid-template-columns:1fr 1fr;gap:34px 60px;max-width:1000px;margin:0 auto 70px}
+.svc-col p{font-size:13px;line-height:1.65;color:#222;margin:0 0 10px}
+.svc-title{text-align:center;font-size:20px;font-weight:600;color:#0b0b0b;margin:0 0 12px}
+.svc-divider{display:flex;align-items:center;gap:8px;margin:0 0 22px}
+.svc-divider:before,.svc-divider:after{content:"";flex:1;height:1px;background:#222}
+.svc-divider span{color:#f5b301;font-size:14px;line-height:1}
+.svc-checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.svc-checks li{position:relative;padding-left:32px;font-size:13px;line-height:1.5;color:#222}
+.svc-checks li:before{content:"✓";position:absolute;left:0;top:-2px;width:20px;height:20px;border-radius:50%;background:var(--purple);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.svc-col p.svc-disclaimer{font-size:10.5px;line-height:1.5;margin-top:16px}
+.svc-center{max-width:720px;margin:0 auto;text-align:center}
+.svc-center .svc-main-title{margin-bottom:22px}
+.svc-center p{font-size:13.5px;line-height:1.7;color:#222;margin:0 0 20px}
+.svc-schedule-btn{display:inline-flex;align-items:center;gap:8px;background:var(--purple);color:#fff;padding:11px 22px;font-size:13px;font-weight:700;transition:.2s}
+.svc-schedule-btn:hover{background:var(--purple-dark)}
+@media(max-width:760px){.svc-row{grid-template-columns:1fr;gap:28px;margin-bottom:50px}.svc-main-title{font-size:25px}.page-waves{height:70px}.svc-trainings,.svc-products,.svc-interested{padding-bottom:100px}}

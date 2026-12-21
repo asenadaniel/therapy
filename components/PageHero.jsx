@@ -12,12 +12,12 @@ export default function PageHero({
         <h1>{title}</h1>
         {text && <p>{text}</p>}
         <div className="hero-actions">
-          <Link className="button button-dark" href="/schedule">
+          {/* <Link className="button button-dark" href="/schedule">
             Begin your journey <span>↗</span>
           </Link>
           <Link className="text-link" href="/services">
             Explore services
-          </Link>
+          </Link> */}
         </div>
       </div>
       <div className="page-hero-art">
